@@ -10,7 +10,7 @@ Dieses Projekt wurde von dem [deutschen Pythonforum](https://www.python-forum.de
 
 - cpdef 4
 - sebastian2443 4
-- (BlackJack(marrin), Snafu(??) eher so 6-9)
+- (BlackJack(marrin), Snafu(seblin) eher so 6-9)
 
 2. Gruppen
 -----------
@@ -25,4 +25,4 @@ Dieses Projekt wurde von dem [deutschen Pythonforum](https://www.python-forum.de
 - cpdef (bin aber auch nicht der Meister)
 
 2.4. Zusammensteller, Pull-request-übernehmer
-- (Snafu?)
+- (seblin?)
