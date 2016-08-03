@@ -18,7 +18,7 @@ Dieses Projekt wurde von dem [deutschen Pythonforum](https://www.python-forum.de
 2.1. Entwickler
 - alle?
 
-2.2. Codeüberleser ( :-) weiß jemand einen besserern namen)
+2.2. Qualitätsbeauftragter
 - (eher so Leute im bereich 6-9)
 
 2.3. Komponist
