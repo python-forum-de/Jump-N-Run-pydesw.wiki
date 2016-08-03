@@ -26,6 +26,7 @@ Dieses Projekt wurde von dem [deutschen Pythonforum](https://www.python-forum.de
 2.4. Grafiker
 - cpdef (bin aber auch nicht der Meister)
 - sebastian2443 (einfache Grafiken schaffe ich)
+- psython (dafür bin ich auch zu haben)
 
 2.4. Zusammensteller, Pull-request-übernehmer
-- (seblin?)
+- (seblin, marrin?)
