@@ -11,19 +11,3 @@
 * Dav1d : Dav1dde : (??)
 * ?? : psython : (??)
 
-### 2. Organisationstruktur ###
-
-2.1 Entwickler: Alle?
-
-2.2 Qualitätsbeauftragter: (eher so Leute im bereich 6-9) 
-* seblin
-
-2.3 Komponist:
-
-2.4 Grafiker: 
-* cpdef (bin aber auch nicht der Meister)
-* sebastian0202 (einfache Grafiken bekomme ich hin)
-
-2.4. Zusammensteller (Merge):
-* (seblin?)
-
