@@ -21,8 +21,11 @@ Dieses Projekt wurde von dem [deutschen Pythonforum](https://www.python-forum.de
 2.2. Codeüberleser ( :-) weiß jemand einen besserern namen)
 - (eher so Leute im bereich 6-9)
 
-2.3. Musikanten, Graphiker
+2.3. Komponist
+
+2.4. Grafiker
 - cpdef (bin aber auch nicht der Meister)
+- sebastian2443 (einfache Grafiken schaffe ich)
 
 2.4. Zusammensteller, Pull-request-übernehmer
 - (seblin?)
