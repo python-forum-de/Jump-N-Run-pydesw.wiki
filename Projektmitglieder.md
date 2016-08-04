@@ -2,14 +2,14 @@
 
 <em>(Stufen von 1-9; 1-3 Anfänger, 4-6 Fortgeschrittener, 7-9 Profi)
 
-**Python-Forum.de Nutzername : Github.com Nutzername : Stufe**
-
-* Pygoscelis Papua : cpdef : (4)
-* sebastian0202 : sebastian2443 : (4)
-* BlackJack : marrin : (6-9)
-* snafu : seblin : (6-9)
-* Dav1d : Dav1dde : (??)
-* Py19917062 : psython : (3-4)
-* miracle173 : miracle173 (??)
-* ?? : TCRserver
-
+Python-Forum | Github | Erfahrungsgrad
+-------------| -------| --------------
+[BlackJack](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=714) | [marrin](https://github.com/marrin) | 6-9
+[Dav1d](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=8989) | [Dav1dde](https://github.com/Dav1dde) | k.A.
+[Kebap](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=12063) | [Kebap](https://github.com/Kebap) | k.A.
+[miracle173](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=17135) | [miracle173](https://github.com/miracle173) | k.A.
+[Py19917062](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=8107) | [psython](https://github.com/psython) | 3
+[Pygoscelis Papua](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=16048) | [cpdef](https://github.com/cpdef) | 4
+[sebastian0202](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=17403) | [sebastian2443](https://github.com/sebastian2443) | 4
+[snafu](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=6482) | [seblin](https://github.com/seblin) | 6-9
+k.A. | [TCRserver](https://github.com/TCRserver) | k.A.
