@@ -18,7 +18,7 @@ Dieses Projekt wurde von dem [deutschen Pythonforum](https://www.python-forum.de
 -----------
 
 **Die Frage ob wir Gruppen wirklich brauche ist noch nicht abschließend geklärt.
-Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams)**
+Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams). **
 
 2.1. Entwickler
 - alle?
