@@ -13,3 +13,5 @@ Python-Forum | Github | Erfahrungsgrad
 [sebastian0202](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=17403) | [sebastian2443](https://github.com/sebastian2443) | 4
 [snafu](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=6482) | [seblin](https://github.com/seblin) | 6-9
 k.A. | [TCRserver](https://github.com/TCRserver) | k.A.
+
+Soll diese Seite gelöscht werden? Siehe [https://github.com/python-forum-de/python-forum-de.github.io/wiki](https://github.com/python-forum-de/python-forum-de.github.io/wiki)
