@@ -12,12 +12,13 @@ Dieses Projekt wurde von dem [deutschen Pythonforum](https://www.python-forum.de
 - sebastian2443 4
 - (BlackJack(marrin), Snafu(seblin) eher so 6-9)
 
-**(**
-Die Frage ob wir Gruppen wirklich brauche ist noch nicht abschließend geklärt.
-Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams)
+
 
 2. Gruppen
 -----------
+
+**Die Frage ob wir Gruppen wirklich brauche ist noch nicht abschließend geklärt.
+Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams)**
 
 2.1. Entwickler
 - alle?
@@ -34,5 +35,3 @@ Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams)
 
 2.4. Zusammensteller, Pull-request-übernehmer
 - (seblin, marrin?)
-
-**)**
