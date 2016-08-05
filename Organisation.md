@@ -12,6 +12,7 @@ Dieses Projekt wurde von dem [deutschen Pythonforum](https://www.python-forum.de
 - sebastian2443 4
 - (BlackJack(marrin), Snafu(seblin) eher so 6-9)
 
+****(****
 2. Gruppen
 -----------
 
