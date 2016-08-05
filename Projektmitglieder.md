@@ -4,7 +4,8 @@
 
 Python-Forum | Github | Erfahrungsgrad
 -------------| -------| --------------
-[BlackJack](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=714) | [marrin](https://github.com/marrin) | 6-9
+[BlackJack](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=714) | [marrin](https://github.com/marrin) | 6-9 \
+
 [Dav1d](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=8989) | [Dav1dde](https://github.com/Dav1dde) | k.A.
 [Kebap](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=12063) | [Kebap](https://github.com/Kebap) | k.A.
 [miracle173](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=17135) | [miracle173](https://github.com/miracle173) | k.A.
