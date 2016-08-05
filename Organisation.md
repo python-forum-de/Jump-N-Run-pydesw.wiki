@@ -12,12 +12,13 @@ Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams). 
 ####1. Entwickler
 - alle
 
-####1. Qualitätsbeauftragter
+####2. Qualitätsbeauftragter
 - wechselt monatlich
 
-####1. Komponist
+####3. Komponist
 - cpdef (wenn es sein muss)
-####1. Grafiker
+
+####4. Grafiker
 - cpdef (bin aber auch nicht der Meister)
 - sebastian2443 (einfache Grafiken schaffe ich)
 - psython (dafür bin ich auch zu haben)
