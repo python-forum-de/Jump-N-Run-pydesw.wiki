@@ -21,6 +21,3 @@ Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams). 
 - cpdef (bin aber auch nicht der Meister)
 - sebastian2443 (einfache Grafiken schaffe ich)
 - psython (dafür bin ich auch zu haben)
-
-2.4. Zusammensteller, Pull-request-übernehmer
-- (seblin, marrin?)
