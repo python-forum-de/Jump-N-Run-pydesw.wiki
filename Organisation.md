@@ -10,10 +10,10 @@ Gruppen
 Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams). **
 
 2.1. Entwickler
-- alle?
+- alle
 
 2.2. Qualitätsbeauftragter
-- (eher so Leute im bereich 6-9)
+- wechselt monatlich
 
 2.3. Komponist
 
