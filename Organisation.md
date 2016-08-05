@@ -9,18 +9,15 @@ Gruppen
 **Die Frage ob wir Gruppen wirklich brauche ist noch nicht abschließend geklärt.
 Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams). **
 
-1. Entwickler
-
+####1. Entwickler
 - alle
 
-1. Qualitätsbeauftragter
-
+####1. Qualitätsbeauftragter
 - wechselt monatlich
 
-1. Komponist
+####1. Komponist
 
-1. Grafiker
-
+####1. Grafiker
 - cpdef (bin aber auch nicht der Meister)
 - sebastian2443 (einfache Grafiken schaffe ich)
 - psython (dafür bin ich auch zu haben)
