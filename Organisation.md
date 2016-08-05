@@ -16,7 +16,7 @@ Bis jetzt reichen diese [Teams](https://github.com/orgs/python-forum-de/teams). 
 - wechselt monatlich
 
 ####1. Komponist
-
+- cpdef (wenn es sein muss)
 ####1. Grafiker
 - cpdef (bin aber auch nicht der Meister)
 - sebastian2443 (einfache Grafiken schaffe ich)
