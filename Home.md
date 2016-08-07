@@ -4,5 +4,5 @@ Alle [Projektmitglieder](https://github.com/python-forum-de/python-forum-de.gith
 
 Hier erfahrt ihr etwas über die [Organisationsstruktur](https://github.com/python-forum-de/Jump-N-Run-pydesw/wiki/Organisation).
 
-[Hier](https://github.com/python-forum-de/python-forum-de.github.io/wiki/Regeln-für-Pull-requests)  geht es zu den Regeln für das Übernehmen von Pull requests.
+Es gibt schon  [Regeln für das Übernehmen von Pull-Requests](https://github.com/python-forum-de/python-forum-de.github.io/wiki/Regeln-für-Pull-requests).
 
